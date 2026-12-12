@@ -11,3 +11,15 @@ def greeting(sayhi):
 sayhi=input("Greeting in your language:")
 print (greeting(sayhi))
   
+
+
+
+#printing numbers 1 to 10 using recursion in python
+def count(n):
+      print(n)
+      if n>=10:
+        return "Thanks"
+      return count(n + 1)
+
+print(count(1))
+
