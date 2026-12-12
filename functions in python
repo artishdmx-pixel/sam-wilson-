@@ -1,4 +1,6 @@
 #code for greeting in python using function
+
+
 def greeting(sayhi):
     if sayhi=="namste":
       return "NAMSTE ME AAPKI KOI MDD KR SKTA HU KY"
